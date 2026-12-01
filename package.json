@@ -1,7 +1,7 @@
 {
   "name": "schemastore",
   "displayName": "JSON Schema Store Catalog",
-  "version": "1.0.373",
+  "version": "1.0.374",
   "publisher": "remcohaszing",
   "description": "Use the JSON Schema Store catalog for JSON schema validation.",
   "author": "Remco Haszing <remcohaszing@gmail.com>",
@@ -542,6 +542,17 @@
         "fileMatch": "*.cps"
       },
       {
+        "url": "https://crossly.net/schemas/automation-recipe-bundle-v1.json",
+        "fileMatch": [
+          "*.crossly-recipes.json",
+          "crossly-recipes/recipes/all.json"
+        ]
+      },
+      {
+        "url": "https://crossly.net/schemas/automation-recipe-v1.json",
+        "fileMatch": "*.crossly-recipe.json"
+      },
+      {
         "url": "https://cursor.com/schemas/environment.schema.json",
         "fileMatch": ".cursor/environment.json"
       },
@@ -780,6 +791,10 @@
           "*.liquilens-evidence-carrier.json",
           "liquilens-evidence-carrier.json"
         ]
+      },
+      {
+        "url": "https://mahorobalab.github.io/metatext-spec/schemas/v1/metatext.schema.json",
+        "fileMatch": "*.metatext.jsonc"
       },
       {
         "url": "https://mermaid.js.org/schemas/config.schema.json",
@@ -1380,6 +1395,10 @@
       {
         "url": "https://raw.githubusercontent.com/IBM/zopeneditor-about/main/zcodeformat/zcodeformat-schema-0.0.1.json",
         "fileMatch": "zcodeformat.json"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Idevsec/creduent/main/schemas/agent.schema.json",
+        "fileMatch": "creduent.json"
       },
       {
         "url": "https://raw.githubusercontent.com/int-brain-lab/bpod-core/main/.schema/statemachine.json",
@@ -2060,6 +2079,17 @@
       {
         "url": "https://specpin.ohnice.app/schema/v1.json",
         "fileMatch": ".specs/*.spec.json"
+      },
+      {
+        "url": "https://standard.rand0m.ai/aieds/v2/aieds.schema.json",
+        "fileMatch": "*.aieds.json"
+      },
+      {
+        "url": "https://stepan4002.github.io/plumbcheck/schema/contract-v1.schema.json",
+        "fileMatch": [
+          "*.plumbcheck.json",
+          "plumbcheck/*contract*.json"
+        ]
       },
       {
         "url": "https://supabase.com/schemas/config/v1.json",

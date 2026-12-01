@@ -26,6 +26,9 @@
     },
     {
       "$ref": "https://www.schemastore.org/abc-clinical-demand-forecast-6.0.0.json"
+    },
+    {
+      "$ref": "https://www.schemastore.org/abc-clinical-demand-forecast-6.1.0.json"
     }
   ]
 }

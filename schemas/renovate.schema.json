@@ -17,6 +17,9 @@
     },
     {
       "$ref": "https://www.schemastore.org/renovate-43.json"
+    },
+    {
+      "$ref": "https://www.schemastore.org/renovate-44.json"
     }
   ]
 }

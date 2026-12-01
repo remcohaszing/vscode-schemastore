@@ -43,6 +43,12 @@
       "$ref": "https://www.schemastore.org/abc-supply-plan-14.3.0.json"
     },
     {
+      "$ref": "https://www.schemastore.org/abc-supply-plan-14.4.0.json"
+    },
+    {
+      "$ref": "https://www.schemastore.org/abc-supply-plan-14.5.0.json"
+    },
+    {
       "$ref": "https://www.schemastore.org/abc-supply-plan-2.0.0.json"
     },
     {

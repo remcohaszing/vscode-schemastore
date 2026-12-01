@@ -13,6 +13,9 @@
       "$ref": "https://www.schemastore.org/aiproj-1.11.json"
     },
     {
+      "$ref": "https://www.schemastore.org/aiproj-1.12.json"
+    },
+    {
       "$ref": "https://www.schemastore.org/aiproj-1.2.json"
     },
     {
