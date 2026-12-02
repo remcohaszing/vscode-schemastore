@@ -1,0 +1,16 @@
+{
+  "anyOf": [
+    {
+      "$ref": "https://openskopos.org/schema/artifact/0.1.json"
+    },
+    {
+      "$ref": "https://openskopos.org/schema/artifact/0.2.json"
+    },
+    {
+      "$ref": "https://openskopos.org/schema/artifact/0.3.json"
+    },
+    {
+      "$ref": "https://openskopos.org/schema/artifact/latest.json"
+    }
+  ]
+}

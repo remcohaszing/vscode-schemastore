@@ -1,7 +1,7 @@
 {
   "name": "schemastore",
   "displayName": "JSON Schema Store Catalog",
-  "version": "1.0.374",
+  "version": "1.0.375",
   "publisher": "remcohaszing",
   "description": "Use the JSON Schema Store catalog for JSON schema validation.",
   "author": "Remco Haszing <remcohaszing@gmail.com>",
@@ -360,6 +360,17 @@
         ]
       },
       {
+        "url": "./schemas/resume.schema.json",
+        "fileMatch": [
+          "*.resume.json",
+          "resume.json"
+        ]
+      },
+      {
+        "url": "./schemas/skopos.schema.json",
+        "fileMatch": "*.skopos.json"
+      },
+      {
         "url": "./schemas/specif.schema.json",
         "fileMatch": [
           "*.specif",
@@ -553,6 +564,10 @@
         "fileMatch": "*.crossly-recipe.json"
       },
       {
+        "url": "https://crossly.net/schemas/workflow-v1.json",
+        "fileMatch": "*.crossly-workflow.json"
+      },
+      {
         "url": "https://cursor.com/schemas/environment.schema.json",
         "fileMatch": ".cursor/environment.json"
       },
@@ -579,6 +594,16 @@
       {
         "url": "https://docs.itero.sh/schema/itero.config.json",
         "fileMatch": "itero.config.json"
+      },
+      {
+        "url": "https://docs.shipstatic.com/ship.schema.json",
+        "fileMatch": [
+          "_site/ship.json",
+          "build/ship.json",
+          "dist/ship.json",
+          "out/ship.json",
+          "public/ship.json"
+        ]
       },
       {
         "url": "https://download.qt.io/official_releases/qtcreator/latest/installer_source/jsonschemas/project.json",
@@ -859,10 +884,6 @@
           "opencode.json",
           "opencode.jsonc"
         ]
-      },
-      {
-        "url": "https://openskopos.org/schema/artifact/0.1.json",
-        "fileMatch": "*.skopos.json"
       },
       {
         "url": "https://pitcms.net/schema/pitcms.schema.json",
@@ -1456,13 +1477,6 @@
           "*.filespec",
           "*filespec*.json",
           "filespecs/*.json"
-        ]
-      },
-      {
-        "url": "https://raw.githubusercontent.com/jsonresume/resume-schema/v1.0.0/schema.json",
-        "fileMatch": [
-          "*.resume.json",
-          "resume.json"
         ]
       },
       {
