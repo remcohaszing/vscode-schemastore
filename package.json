@@ -1,7 +1,7 @@
 {
   "name": "schemastore",
   "displayName": "JSON Schema Store Catalog",
-  "version": "1.0.375",
+  "version": "1.0.376",
   "publisher": "remcohaszing",
   "description": "Use the JSON Schema Store catalog for JSON schema validation.",
   "author": "Remco Haszing <remcohaszing@gmail.com>",
@@ -648,6 +648,10 @@
         "fileMatch": "*.formhaus.json"
       },
       {
+        "url": "https://genogramai.com/schemas/genogram/v1.json",
+        "fileMatch": "*.genogram.json"
+      },
+      {
         "url": "https://getcomposer.org/schema.json",
         "fileMatch": "composer.json"
       },
@@ -861,6 +865,10 @@
       {
         "url": "https://motif.land/api/motif.schema.json",
         "fileMatch": "motif.json"
+      },
+      {
+        "url": "https://musicairegister.org/mard/0.2/schema.json",
+        "fileMatch": "*.mard.json"
       },
       {
         "url": "https://nodejs.org/docs/latest/node-config-schema.json",
@@ -1296,6 +1304,10 @@
       {
         "url": "https://raw.githubusercontent.com/expo/eas-cli/main/packages/eas-json/schema/eas.schema.json",
         "fileMatch": "eas.json"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/failwyn/WebCondenser/main/schema/webcondenser.schema.json",
+        "fileMatch": "webcondenser.json"
       },
       {
         "url": "https://raw.githubusercontent.com/firebase/firebase-tools/master/schema/firebase-config.json",
