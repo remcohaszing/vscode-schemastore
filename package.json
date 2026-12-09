@@ -1,7 +1,7 @@
 {
   "name": "schemastore",
   "displayName": "JSON Schema Store Catalog",
-  "version": "1.0.376",
+  "version": "1.0.377",
   "publisher": "remcohaszing",
   "description": "Use the JSON Schema Store catalog for JSON schema validation.",
   "author": "Remco Haszing <remcohaszing@gmail.com>",
@@ -232,6 +232,10 @@
       {
         "url": "./schemas/manifest.schema.json",
         "fileMatch": "manifest.json"
+      },
+      {
+        "url": "./schemas/mard.schema.json",
+        "fileMatch": "*.mard.json"
       },
       {
         "url": "./schemas/memnex.schema.json",
@@ -865,10 +869,6 @@
       {
         "url": "https://motif.land/api/motif.schema.json",
         "fileMatch": "motif.json"
-      },
-      {
-        "url": "https://musicairegister.org/mard/0.2/schema.json",
-        "fileMatch": "*.mard.json"
       },
       {
         "url": "https://nodejs.org/docs/latest/node-config-schema.json",
@@ -1948,10 +1948,6 @@
         ]
       },
       {
-        "url": "https://raw.githubusercontent.com/thanhtrieunguyen/ai-policy-kit/main/schema/v0.1/ai-policy.schema.json",
-        "fileMatch": "ai-policy.json"
-      },
-      {
         "url": "https://raw.githubusercontent.com/thomaspoignant/go-feature-flag/main/.schema/flag-schema.json",
         "fileMatch": "*.goff.json"
       },
@@ -2254,6 +2250,10 @@
         ]
       },
       {
+        "url": "https://www.schemastore.org/ai-policy.json",
+        "fileMatch": "ai-policy.json"
+      },
+      {
         "url": "https://www.schemastore.org/aiconfig-1.0.json",
         "fileMatch": [
           "*.aiconfig.json",
@@ -2430,6 +2430,13 @@
       {
         "url": "https://www.schemastore.org/cdk.json",
         "fileMatch": "cdk.json"
+      },
+      {
+        "url": "https://www.schemastore.org/cdxgen.json",
+        "fileMatch": [
+          ".cdxgen.json",
+          ".cdxgenrc"
+        ]
       },
       {
         "url": "https://www.schemastore.org/changepacks.json",
@@ -2904,6 +2911,13 @@
         "fileMatch": "*.jsonld"
       },
       {
+        "url": "https://www.schemastore.org/krill.json",
+        "fileMatch": [
+          "krill.conf",
+          "krillta.conf"
+        ]
+      },
+      {
         "url": "https://www.schemastore.org/language-configuration.json",
         "fileMatch": "language-configuration.json"
       },
@@ -3129,6 +3143,10 @@
         "fileMatch": "nodemon.json"
       },
       {
+        "url": "https://www.schemastore.org/nogon.json",
+        "fileMatch": ".histerrc"
+      },
+      {
         "url": "https://www.schemastore.org/now.json",
         "fileMatch": "now.json"
       },
@@ -3349,6 +3367,10 @@
           "*.roomodes",
           ".roomodes"
         ]
+      },
+      {
+        "url": "https://www.schemastore.org/rotonda.json",
+        "fileMatch": "rotonda.conf"
       },
       {
         "url": "https://www.schemastore.org/rust-project.json",

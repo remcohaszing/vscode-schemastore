@@ -1,0 +1,10 @@
+{
+  "anyOf": [
+    {
+      "$ref": "https://musicairegister.org/mard/0.2/schema.json"
+    },
+    {
+      "$ref": "https://musicairegister.org/mard/0.3/schema.json"
+    }
+  ]
+}
