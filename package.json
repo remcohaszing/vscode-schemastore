@@ -1,7 +1,7 @@
 {
   "name": "schemastore",
   "displayName": "JSON Schema Store Catalog",
-  "version": "1.0.377",
+  "version": "1.0.378",
   "publisher": "remcohaszing",
   "description": "Use the JSON Schema Store catalog for JSON schema validation.",
   "author": "Remco Haszing <remcohaszing@gmail.com>",
@@ -3544,6 +3544,10 @@
       {
         "url": "https://www.schemastore.org/ti8m-cdk-environment-definition.json",
         "fileMatch": "environment-definition.json"
+      },
+      {
+        "url": "https://www.schemastore.org/tikner-code-marketplace.json",
+        "fileMatch": ".tikner-plugin/marketplace.json"
       },
       {
         "url": "https://www.schemastore.org/tldr.json",
