@@ -1,7 +1,7 @@
 {
   "name": "schemastore",
   "displayName": "JSON Schema Store Catalog",
-  "version": "1.0.379",
+  "version": "1.0.380",
   "publisher": "remcohaszing",
   "description": "Use the JSON Schema Store catalog for JSON schema validation.",
   "author": "Remco Haszing <remcohaszing@gmail.com>",
@@ -975,6 +975,13 @@
       {
         "url": "https://raw.githubusercontent.com/asyncapi/website/master/scripts/tools/tools-schema.json",
         "fileMatch": ".asyncapi-tool"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Autotouch-AI/autotouch-go/main/schema/autotouch.schema.json",
+        "fileMatch": [
+          ".autotouch.json",
+          "autotouch.json"
+        ]
       },
       {
         "url": "https://raw.githubusercontent.com/Avanade/Beef/master/tools/Beef.CodeGen.Core/Schema/database.beef-5.json",
