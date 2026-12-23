@@ -1,0 +1,13 @@
+{
+  "anyOf": [
+    {
+      "$ref": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/v0.3.0/drf/schema/drf-schema.json"
+    },
+    {
+      "$ref": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/v0.3.1/drf/schema/drf-schema.json"
+    },
+    {
+      "$ref": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/v0.4.0/drf/schema/drf-schema.json"
+    }
+  ]
+}

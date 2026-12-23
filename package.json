@@ -1,7 +1,7 @@
 {
   "name": "schemastore",
   "displayName": "JSON Schema Store Catalog",
-  "version": "1.0.382",
+  "version": "1.0.383",
   "publisher": "remcohaszing",
   "description": "Use the JSON Schema Store catalog for JSON schema validation.",
   "author": "Remco Haszing <remcohaszing@gmail.com>",
@@ -121,6 +121,10 @@
         "fileMatch": "config-g2p.json"
       },
       {
+        "url": "./schemas/crf.schema.json",
+        "fileMatch": "*.crf.json"
+      },
+      {
         "url": "./schemas/cryproj.schema.json",
         "fileMatch": "*.cryproj"
       },
@@ -148,6 +152,10 @@
           ".devinit.json",
           "devinit.json"
         ]
+      },
+      {
+        "url": "./schemas/drf.schema.json",
+        "fileMatch": "*.drf.json"
       },
       {
         "url": "./schemas/editorconfig-checker.schema.json",
@@ -1769,14 +1777,6 @@
         "fileMatch": "quilt.mod.json"
       },
       {
-        "url": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/main/crf/schema/crf-schema.json",
-        "fileMatch": "*.crf.json"
-      },
-      {
-        "url": "https://raw.githubusercontent.com/reasoning-formats/reasoning-formats/main/drf/schema/drf-schema.json",
-        "fileMatch": "*.drf.json"
-      },
-      {
         "url": "https://raw.githubusercontent.com/rebaz94/macro_kit/refs/heads/main/macro_schema.json",
         "fileMatch": "macro.json"
       },
@@ -1902,6 +1902,10 @@
       {
         "url": "https://raw.githubusercontent.com/SlavaVedernikov/C4InterFlow/refs/heads/master/C4InterFlow/schema.json",
         "fileMatch": "*.c4interflow.json"
+      },
+      {
+        "url": "https://raw.githubusercontent.com/slotaudit/open-rtp-spec/main/schema/rtp-disclosure.schema.json",
+        "fileMatch": ".well-known/rtp-disclosure.json"
       },
       {
         "url": "https://raw.githubusercontent.com/space-wizards/RobustToolbox/refs/heads/master/Schemas/rsi.json",
@@ -2063,6 +2067,10 @@
         "fileMatch": ".config/micro/settings.json"
       },
       {
+        "url": "https://rechnungsklar.de/schemas/invoice/v1.json",
+        "fileMatch": "*.rechnungsklar.json"
+      },
+      {
         "url": "https://relativ-it.github.io/Butane-Schemas/Butane-Schema.json",
         "fileMatch": "*.bu"
       },
@@ -2092,6 +2100,10 @@
       {
         "url": "https://schemas.metatoy.com/validonce/rules-file-v1.json",
         "fileMatch": "*.validonce.json"
+      },
+      {
+        "url": "https://sicolistudios.com/format/schema/bgcf-v2.schema.json",
+        "fileMatch": "*.bgcf.json"
       },
       {
         "url": "https://skill-map.ai/spec/v1/extensions/extension-manifest.schema.json",
@@ -2732,6 +2744,15 @@
         "fileMatch": "fabric.mod.json"
       },
       {
+        "url": "https://www.schemastore.org/flashjson.json",
+        "fileMatch": [
+          "*.flashjson.json",
+          ".flashjsonrc.json",
+          "flashjson.json",
+          "flashjson.schema.json"
+        ]
+      },
+      {
         "url": "https://www.schemastore.org/flatpak-manifest.json",
         "fileMatch": "*.flatpak.json"
       },
@@ -3204,6 +3225,10 @@
           ".nycrc",
           ".nycrc.json"
         ]
+      },
+      {
+        "url": "https://www.schemastore.org/obsidian-base.json",
+        "fileMatch": "*.base"
       },
       {
         "url": "https://www.schemastore.org/ocelot.json",
