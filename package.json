@@ -1,7 +1,7 @@
 {
   "name": "schemastore",
   "displayName": "JSON Schema Store Catalog",
-  "version": "1.0.383",
+  "version": "1.0.384",
   "publisher": "remcohaszing",
   "description": "Use the JSON Schema Store catalog for JSON schema validation.",
   "author": "Remco Haszing <remcohaszing@gmail.com>",
@@ -848,6 +848,10 @@
           "mermaid.config.json",
           "mermaidrc.json"
         ]
+      },
+      {
+        "url": "https://meta-bit.github.io/mconfig/schemas/mconfig-schema.meta.json",
+        "fileMatch": "*.mconfig-schema.json"
       },
       {
         "url": "https://meta.open-rpc.org/",
@@ -3432,6 +3436,10 @@
       {
         "url": "https://www.schemastore.org/rotonda.json",
         "fileMatch": "rotonda.conf"
+      },
+      {
+        "url": "https://www.schemastore.org/rovo-cli-mcp.json",
+        "fileMatch": ".rovo/mcp.json"
       },
       {
         "url": "https://www.schemastore.org/rust-project.json",
