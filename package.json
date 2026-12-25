@@ -1,7 +1,7 @@
 {
   "name": "schemastore",
   "displayName": "JSON Schema Store Catalog",
-  "version": "1.0.384",
+  "version": "1.0.385",
   "publisher": "remcohaszing",
   "description": "Use the JSON Schema Store catalog for JSON schema validation.",
   "author": "Remco Haszing <remcohaszing@gmail.com>",
@@ -1347,6 +1347,10 @@
         "fileMatch": "webcondenser.json"
       },
       {
+        "url": "https://raw.githubusercontent.com/fastfetch-cli/fastfetch/dev/doc/json_schema.json",
+        "fileMatch": "fastfetch/config.jsonc"
+      },
+      {
         "url": "https://raw.githubusercontent.com/firebase/firebase-tools/master/schema/firebase-config.json",
         "fileMatch": "firebase.json"
       },
@@ -1741,10 +1745,38 @@
         ]
       },
       {
+        "url": "https://raw.githubusercontent.com/Presencis-com/bom-schemas/main/schemas/bom-composition.schema.json",
+        "fileMatch": [
+          "*.bom-composition.json",
+          "bom-composition.json"
+        ]
+      },
+      {
         "url": "https://raw.githubusercontent.com/Presencis-com/bom-schemas/main/schemas/cbom.schema.json",
         "fileMatch": [
           "*.cbom.json",
           "cbom.json"
+        ]
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Presencis-com/bom-schemas/main/schemas/lip-compute.schema.json",
+        "fileMatch": [
+          "*.lip-compute.json",
+          "lip-compute.json"
+        ]
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Presencis-com/bom-schemas/main/schemas/living-vsbom.schema.json",
+        "fileMatch": [
+          "*.living-vsbom.json",
+          "living-vsbom.json"
+        ]
+      },
+      {
+        "url": "https://raw.githubusercontent.com/Presencis-com/bom-schemas/main/schemas/metered-receipt.schema.json",
+        "fileMatch": [
+          "*.metered-receipt.json",
+          "metered-receipt.json"
         ]
       },
       {
