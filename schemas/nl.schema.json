@@ -1,0 +1,13 @@
+{
+  "anyOf": [
+    {
+      "$ref": "https://raw.githubusercontent.com/Neotys-Labs/neoload-models/v3/schemas/v3.0/as-code.schema.json"
+    },
+    {
+      "$ref": "https://raw.githubusercontent.com/Neotys-Labs/neoload-models/v3/schemas/v3.1/as-code.schema.json"
+    },
+    {
+      "$ref": "https://raw.githubusercontent.com/Neotys-Labs/neoload-models/v3/schemas/v3.2/as-code.schema.json"
+    }
+  ]
+}

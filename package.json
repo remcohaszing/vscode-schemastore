@@ -1,7 +1,7 @@
 {
   "name": "schemastore",
   "displayName": "JSON Schema Store Catalog",
-  "version": "1.0.386",
+  "version": "1.0.387",
   "publisher": "remcohaszing",
   "description": "Use the JSON Schema Store catalog for JSON schema validation.",
   "author": "Remco Haszing <remcohaszing@gmail.com>",
@@ -279,6 +279,13 @@
         "fileMatch": [
           "moon.json",
           "moon.jsonc"
+        ]
+      },
+      {
+        "url": "./schemas/nl.schema.json",
+        "fileMatch": [
+          ".neoload.json",
+          ".nl.json"
         ]
       },
       {
@@ -801,6 +808,10 @@
         "fileMatch": ".htmlvalidate.json"
       },
       {
+        "url": "https://hydrometer-ds.com/schemas/config.v1.json",
+        "fileMatch": "ds-scanner.config.json"
+      },
+      {
         "url": "https://infinispan.org/schemas/infinispan-config.json",
         "fileMatch": "infinispan.json"
       },
@@ -1042,6 +1053,10 @@
           "ntangle.jsn",
           "ntangle.json"
         ]
+      },
+      {
+        "url": "https://raw.githubusercontent.com/aws-greengrass/aws-greengrass-gdk-cli/main/gdk/static/config_schema.json",
+        "fileMatch": "gdk-config.json"
       },
       {
         "url": "https://raw.githubusercontent.com/aws/serverless-application-model/main/samtranslator/schema/schema.json",
@@ -1672,13 +1687,6 @@
         "fileMatch": "contribute.json"
       },
       {
-        "url": "https://raw.githubusercontent.com/Neotys-Labs/neoload-cli/master/resources/as-code.latest.schema.json",
-        "fileMatch": [
-          ".neoload.json",
-          ".nl.json"
-        ]
-      },
-      {
         "url": "https://raw.githubusercontent.com/nix-community/nixd/main/nixd/docs/nixd-schema.json",
         "fileMatch": ".nixd.json"
       },
@@ -2233,6 +2241,10 @@
         "fileMatch": "twee-ts.config.json"
       },
       {
+        "url": "https://unpkg.com/app-builder-lib/scheme.json",
+        "fileMatch": "electron-builder.json"
+      },
+      {
         "url": "https://unpkg.com/graphql-config/config-schema.json",
         "fileMatch": [
           ".graphqlrc",
@@ -2303,6 +2315,10 @@
       {
         "url": "https://www.cardgamesimulator.com/schema/cgs.json",
         "fileMatch": "cgs.json"
+      },
+      {
+        "url": "https://www.dadl.ai/schema/v0.2.json",
+        "fileMatch": "*.dadl"
       },
       {
         "url": "https://www.graphql-code-generator.com/config.schema.json",
@@ -2736,10 +2752,6 @@
           "*.easyvcr",
           "cassettes/*.json"
         ]
-      },
-      {
-        "url": "https://www.schemastore.org/electron-builder.json",
-        "fileMatch": "electron-builder.json"
       },
       {
         "url": "https://www.schemastore.org/elm.json",
