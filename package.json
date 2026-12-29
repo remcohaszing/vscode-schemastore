@@ -1,7 +1,7 @@
 {
   "name": "schemastore",
   "displayName": "JSON Schema Store Catalog",
-  "version": "1.0.387",
+  "version": "1.0.388",
   "publisher": "remcohaszing",
   "description": "Use the JSON Schema Store catalog for JSON schema validation.",
   "author": "Remco Haszing <remcohaszing@gmail.com>",
@@ -761,6 +761,20 @@
         ]
       },
       {
+        "url": "https://github.com/ExaDev/sendforth/releases/latest/download/sendforth.schema.json",
+        "fileMatch": [
+          ".sendforth.config.json",
+          ".sendforth.config.jsonc",
+          ".sendforthrc",
+          ".sendforthrc.json",
+          ".sendforthrc.jsonc",
+          "sendforth.config.json",
+          "sendforth.config.jsonc",
+          "sendforth.json",
+          "sendforth.jsonc"
+        ]
+      },
+      {
         "url": "https://github.com/goss-org/goss/raw/master/docs/schema.yaml",
         "fileMatch": "goss.json"
       },
@@ -926,6 +940,10 @@
           "pitcms.json",
           "pitcms.jsonc"
         ]
+      },
+      {
+        "url": "https://prifinance.com/registration/licenses-file/schema.json",
+        "fileMatch": "prifinance-licenses.json"
       },
       {
         "url": "https://pubsign.org/schemas/pubsign-v1.json",
@@ -1821,6 +1839,10 @@
         "fileMatch": "quilt.mod.json"
       },
       {
+        "url": "https://raw.githubusercontent.com/QwenLM/qwen-code/main/packages/vscode-ide-companion/schemas/settings.schema.json",
+        "fileMatch": ".qwen/settings.json"
+      },
+      {
         "url": "https://raw.githubusercontent.com/rebaz94/macro_kit/refs/heads/main/macro_schema.json",
         "fileMatch": "macro.json"
       },
@@ -2596,7 +2618,10 @@
       },
       {
         "url": "https://www.schemastore.org/claude-code-settings.json",
-        "fileMatch": ".claude/settings.json"
+        "fileMatch": [
+          ".claude/settings.json",
+          ".claude/settings.local.json"
+        ]
       },
       {
         "url": "https://www.schemastore.org/clib.json",
@@ -2698,6 +2723,10 @@
         ]
       },
       {
+        "url": "https://www.schemastore.org/depot.json",
+        "fileMatch": "depot.json"
+      },
+      {
         "url": "https://www.schemastore.org/devup.json",
         "fileMatch": "devup.json"
       },
@@ -2719,7 +2748,10 @@
       {
         "url": "https://www.schemastore.org/dockerd.json",
         "fileMatch": [
+          ".docker/daemon.json",
           "docker.json",
+          "docker/config/daemon.json",
+          "docker/daemon.json",
           "dockerd.json"
         ]
       },
@@ -3303,6 +3335,13 @@
         "fileMatch": "*.odgs-metrics.json"
       },
       {
+        "url": "https://www.schemastore.org/ohqs-form-v1.json",
+        "fileMatch": [
+          "*.ohqs.json",
+          "ohqs.form.json"
+        ]
+      },
+      {
         "url": "https://www.schemastore.org/okh.json",
         "fileMatch": [
           "*.okh.json",
@@ -3415,10 +3454,6 @@
       {
         "url": "https://www.schemastore.org/qfconfig.json",
         "fileMatch": "qfconfig.json"
-      },
-      {
-        "url": "https://www.schemastore.org/qwen-code-settings.json",
-        "fileMatch": ".qwen/settings.json"
       },
       {
         "url": "https://www.schemastore.org/radiohound-v0.json",
@@ -3902,6 +3937,15 @@
       {
         "url": "https://zambo.dev/aer-1/schema.json",
         "fileMatch": "*.aer1.json"
+      },
+      {
+        "url": "https://ztds.ai/schemas/network-attestation/v1.json",
+        "fileMatch": [
+          "*.ztds-attestation.json",
+          "*.ztds-nar.json",
+          "ztds-attestation.json",
+          "ztds-nar.json"
+        ]
       }
     ]
   }
