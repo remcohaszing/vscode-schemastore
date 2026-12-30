@@ -1,7 +1,7 @@
 {
   "name": "schemastore",
   "displayName": "JSON Schema Store Catalog",
-  "version": "1.0.388",
+  "version": "1.0.389",
   "publisher": "remcohaszing",
   "description": "Use the JSON Schema Store catalog for JSON schema validation.",
   "author": "Remco Haszing <remcohaszing@gmail.com>",
@@ -3499,6 +3499,10 @@
           ".remarkrc",
           ".remarkrc.json"
         ]
+      },
+      {
+        "url": "https://www.schemastore.org/replit.json",
+        "fileMatch": ".replit"
       },
       {
         "url": "https://www.schemastore.org/resjson.json",
