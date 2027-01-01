@@ -1,7 +1,7 @@
 {
   "name": "schemastore",
   "displayName": "JSON Schema Store Catalog",
-  "version": "1.0.389",
+  "version": "1.0.390",
   "publisher": "remcohaszing",
   "description": "Use the JSON Schema Store catalog for JSON schema validation.",
   "author": "Remco Haszing <remcohaszing@gmail.com>",
@@ -867,14 +867,6 @@
         "fileMatch": "*.metatext.jsonc"
       },
       {
-        "url": "https://mermaid.js.org/schemas/config.schema.json",
-        "fileMatch": [
-          ".mermaidrc.json",
-          "mermaid.config.json",
-          "mermaidrc.json"
-        ]
-      },
-      {
         "url": "https://meta-bit.github.io/mconfig/schemas/mconfig-schema.meta.json",
         "fileMatch": "*.mconfig-schema.json"
       },
@@ -939,6 +931,13 @@
         "fileMatch": [
           "pitcms.json",
           "pitcms.jsonc"
+        ]
+      },
+      {
+        "url": "https://plumbnote.github.io/plumbcheck/schema/contract-v1.schema.json",
+        "fileMatch": [
+          "*.plumbcheck.json",
+          "plumbcheck/*contract*.json"
         ]
       },
       {
@@ -1647,6 +1646,14 @@
         ]
       },
       {
+        "url": "https://raw.githubusercontent.com/mermaid-js/mermaid/master/packages/core/schema/config.schema.yaml",
+        "fileMatch": [
+          ".mermaidrc.json",
+          "mermaid.config.json",
+          "mermaidrc.json"
+        ]
+      },
+      {
         "url": "https://raw.githubusercontent.com/metalbear-co/mirrord/main/mirrord-schema.json",
         "fileMatch": "*.mirrord.json"
       },
@@ -1819,6 +1826,10 @@
           "*.debim",
           "project.debim"
         ]
+      },
+      {
+        "url": "https://raw.githubusercontent.com/pvolok/mprocs/master/schemas/mprocs.json",
+        "fileMatch": "mprocs.json"
       },
       {
         "url": "https://raw.githubusercontent.com/pyrox0/fursona-schema/main/schema-07.json",
@@ -2125,6 +2136,13 @@
         "fileMatch": "*.hk.json"
       },
       {
+        "url": "https://raw.githubusercontent.com/xiaobaiworld/balance-mask/main/schemas/balance-mask-audit.schema.json",
+        "fileMatch": [
+          "*.balance-mask-audit.json",
+          "balance-mask-audit.json"
+        ]
+      },
+      {
         "url": "https://raw.githubusercontent.com/Yash-Singh1/vscode-snippets-json-schema/main/schema.json",
         "fileMatch": "*.code-snippets"
       },
@@ -2135,6 +2153,10 @@
       {
         "url": "https://rechnungsklar.de/schemas/invoice/v1.json",
         "fileMatch": "*.rechnungsklar.json"
+      },
+      {
+        "url": "https://refmuse.com/spec/ai3d/v1.json",
+        "fileMatch": "*.ai3d"
       },
       {
         "url": "https://relativ-it.github.io/Butane-Schemas/Butane-Schema.json",
@@ -2212,13 +2234,6 @@
       {
         "url": "https://standard.rand0m.ai/aieds/v2/aieds.schema.json",
         "fileMatch": "*.aieds.json"
-      },
-      {
-        "url": "https://stepan4002.github.io/plumbcheck/schema/contract-v1.schema.json",
-        "fileMatch": [
-          "*.plumbcheck.json",
-          "plumbcheck/*contract*.json"
-        ]
       },
       {
         "url": "https://supabase.com/schemas/config/v1.json",
@@ -2359,6 +2374,14 @@
           "*mockserver*Initialization.json",
           "mockserver*.json",
           "mockserverInitialization.json"
+        ]
+      },
+      {
+        "url": "https://www.oikonomia-platform.com/schemas/oik-trace/v1.0.0.json",
+        "fileMatch": [
+          "*.oik-trace.json",
+          "*.oik.manifest.json",
+          "oik-trace.json"
         ]
       },
       {
@@ -2727,6 +2750,13 @@
         "fileMatch": "depot.json"
       },
       {
+        "url": "https://www.schemastore.org/determinationdata-linter-manifest.json",
+        "fileMatch": [
+          "index_manifest.json",
+          "linter_public_manifest.json"
+        ]
+      },
+      {
         "url": "https://www.schemastore.org/devup.json",
         "fileMatch": "devup.json"
       },
@@ -3084,7 +3114,10 @@
       },
       {
         "url": "https://www.schemastore.org/license-report-config.json",
-        "fileMatch": "license-report-config.json"
+        "fileMatch": [
+          ".license-reportrc",
+          "license-report-config.json"
+        ]
       },
       {
         "url": "https://www.schemastore.org/linkinator-config.json",
@@ -3253,10 +3286,6 @@
       {
         "url": "https://www.schemastore.org/monika-config-schema.json",
         "fileMatch": "monika.json"
-      },
-      {
-        "url": "https://www.schemastore.org/mprocs-0.6.4.json",
-        "fileMatch": "mprocs.json"
       },
       {
         "url": "https://www.schemastore.org/mtaext.json",
