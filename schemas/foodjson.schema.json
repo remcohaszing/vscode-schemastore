@@ -1,0 +1,10 @@
+{
+  "anyOf": [
+    {
+      "$ref": "https://foodjson.org/schema/0.2.json"
+    },
+    {
+      "$ref": "https://foodjson.org/schema/0.3.json"
+    }
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "name": "schemastore",
   "displayName": "JSON Schema Store Catalog",
-  "version": "1.0.390",
+  "version": "1.0.391",
   "publisher": "remcohaszing",
   "description": "Use the JSON Schema Store catalog for JSON schema validation.",
   "author": "Remco Haszing <remcohaszing@gmail.com>",
@@ -199,6 +199,10 @@
           "*.flagd.json",
           "flagd.json"
         ]
+      },
+      {
+        "url": "./schemas/foodjson.schema.json",
+        "fileMatch": "*.foodjson"
       },
       {
         "url": "./schemas/freifunk-api.schema.json",
@@ -2140,6 +2144,13 @@
         "fileMatch": [
           "*.balance-mask-audit.json",
           "balance-mask-audit.json"
+        ]
+      },
+      {
+        "url": "https://raw.githubusercontent.com/xiaobaiworld/llm-vram-calc/main/schemas/vram-sizing-report.schema.json",
+        "fileMatch": [
+          "*.vram-report.json",
+          "vram-sizing-report.json"
         ]
       },
       {
